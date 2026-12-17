@@ -23,7 +23,7 @@ I obtained my bachelor’s degree from [Peking University](https://english.pku.e
 
 My research focuses on building reliable and self improving AI systems. I am particularly interested in:
 
-- Self improving agents: understanding stable learning in self play ([NeurIPS 2026](https://arxiv.org/abs/2605.22217)) and improving proposer and solver interaction ([arXiv 2026](https://arxiv.org/abs/2609.32228)).
+- Self improving agents: understanding stable learning in self play ([NeurIPS 2026](https://arxiv.org/abs/2605.22217)) and improving proposer and solver interaction ([ICLR 2027](https://arxiv.org/abs/2609.32228)).
 - Trustworthy AI: detecting machine generated text ([EMNLP 2023](https://aclanthology.org/2023.findings-emnlp.318/)), studying watermark robustness ([NAACL 2025](https://arxiv.org/abs/2411.01222)), and evaluating model oversensitivity ([EMNLP 2025](https://arxiv.org/pdf/2510.19005)).
 - Efficient AI: improving prompt compression ([EMNLP 2024](https://aclanthology.org/2024.findings-emnlp.851/)) and reducing overthinking in reasoning models ([COLM 2025](https://arxiv.org/abs/2504.13367)).
 

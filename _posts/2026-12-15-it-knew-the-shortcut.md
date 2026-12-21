@@ -78,4 +78,4 @@ What we would do differently:
 * **Check what a hint gives away.** A solution can reveal the answer format as well as the idea.
 * **Raise the budget and loosen the answer interface before calling a problem hard.**
 
-This experience is what started our work on solve rate as a training signal, described in [Low Solve Rate Is Not Difficulty]({% post_url 2026-12-20-low-solve-rate-is-not-difficulty %}). There, the same pattern shows up at scale: a low solve rate mixes genuine difficulty with failures that are much cheaper, and pressure on solve rate finds the cheap ones first.
+This experience is what started our work on solve rate as a training signal, described in [Chase Low Solve Rate, Get Fake Difficulty]({% post_url 2026-12-20-low-solve-rate-new-framing %}). There, the same pattern shows up at scale: a low solve rate mixes genuine difficulty with failures that are much cheaper, and pressure on solve rate finds the cheap ones first.

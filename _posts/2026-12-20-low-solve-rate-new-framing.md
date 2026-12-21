@@ -70,7 +70,7 @@ So 42% to 73% of the never-solved problems are broken. Most unresolved problems 
 Two confirmed-invalid examples, each answered correctly by Qwen3-8B in all 8 attempts:
 
 * The sum of the distinct prime factors of 7^7 − 7^4. Since 7^7 − 7^4 = 7^4 · 2 · 3^2 · 19, the answer is 31. The reference says 24.
-* The sum of all solutions of x = |2x − |50 − 2x||. The solutions are 10, 50/3 and 50, so the sum is 230/3. The reference says 170/3.
+* The sum of all solutions of x = &#124;2x − &#124;50 − 2x&#124;&#124;. The solutions are 10, 50/3 and 50, so the sum is 230/3. The reference says 170/3.
 
 **Broken problems pile up at zero.** Here is the same audit, grouped by how many of the 8 attempts succeed. Of the 1,000 problems, 621 were solved all 8 times and 122 were solved 5 to 7 times. For these two groups we audited a random sample. The other groups were audited in full.
 
@@ -158,7 +158,7 @@ We trained Qwen3-4B with GRPO, thinking mode off, to turn a DeepScaleR problem i
 
 * **Reward failure**: 1 − (correct attempts)/8. A task the solver never solves gets the full reward of 1.
 * **Reward failure, not counting truncation**: 1 − (correct attempts)/(attempts that finish), so attempts that run out of tokens are left out. A task where all 8 attempts run out of tokens gets 0.
-* **Reward half solved**: 1 − 2·|(correct attempts)/8 − 0.5|. It peaks at 1 when the solver gets 4 of 8 right, and is 0 when it gets none or all of them.
+* **Reward half solved**: 1 − 2·&#124;(correct attempts)/8 − 0.5&#124;. It peaks at 1 when the solver gets 4 of 8 right, and is 0 when it gets none or all of them.
 
 Under all three, an output without a complete task and answer gets 0.
 
